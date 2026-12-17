@@ -1,6 +1,6 @@
 ---
 created: 2026-10-14T10:06
-updated: 2026-10-26T22:04
+updated: 2026-12-09T13:52
 title: Review for more details (media)
 ---
 
@@ -16,7 +16,7 @@ title: Review for more details (media)
 
 # [[2026-10-26]]
 
-- [ ] Carly Rae Jepsen Emotion (10th Anniversary Edition) - listen to this first. or rather, RELISTEN, and all the way through, in order. because i want to read [[Hanif Abdurraqib]]'s ["Carly Rae Jepsen – “E•MO•TION”](http://theaccountmagazine.com/?article=two-poems-18) in _The Account_ 
+- [ ] Carly Rae Jepsen Emotion (10th Anniversary Edition) - listen to this first. or rather, RELISTEN, and all the way through, in order. because i want to read [[Inspiration/Public Figures/Hanif Abdurraqib]]'s ["Carly Rae Jepsen – “E•MO•TION”](http://theaccountmagazine.com/?article=two-poems-18) in _The Account_ 
 - [ ] I want to read Abdurraqib's poem ["The Summer A Tribe Called Quest Broke Up"](http://www.muzzlemagazine.com/hanif-abdurraqib.html) in _Muzzle_ - but first, i would like to [[listen through all of A Tribe Called Quest's discography]]  
 
 # [[2026-10-22]]
