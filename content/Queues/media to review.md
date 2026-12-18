@@ -1,6 +1,6 @@
 ---
 created: 2026-10-14T10:06
-updated: 2026-12-09T13:52
+updated: 2026-12-18T09:12
 title: Review for more details (media)
 ---
 
@@ -58,5 +58,5 @@ Why? I want to listen again to what [[Slayyyter]] says about why [[WOR$T GIRL IN
 
 # [[2024-11-18]] 
 
-I keep not watching this and want to know what’s so wrong about the 3rd place 
+I keep not watching this and want to know what’s so wrong about the 3rd place according tho this person
 [**Third Place vs. Right to the City**](https://youtube.com/watch?v=8E5MegoW2pA&si=uP7sdrvIVBt7xunk)
